@@ -77,3 +77,11 @@ Programa que calcula e imprime los 10 primeros Fibonacci
  Fibonacci de 9 es: 34
 
  Fibonacci de 10 es: 55 
+
+## Concluciones
+El uso de la recursión permite a los programadores especificar soluciones naturales, sencillas, que serían, en caso contrario, difíciles de resolver. 
+
+## Bibliografia
+* https://es.slideshare.net/DigitalXlien/recursividad-en-poo-java
+* https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_Java/Funciones_recursivas
+* http://www.tutorialesprogramacionya.com/javaya/detalleconcepto.php?codigo=123&punto=&inicio=
