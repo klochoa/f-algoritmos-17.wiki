@@ -31,33 +31,49 @@ Se le conoce a recursividad indirecta, cuando el subprograma llama a otro, y és
 Programa que calcula e imprime los 10 primeros Fibonacci 
 
          public class CalculoFibonacci { 
-             public int fibonacci(int numero) { 
-                 if ((numero == 0 ) || (numero == 1) )
-                    return numero; 
-                 else 
-                    return fibonacci(numero - 1) + fibonacci(numero - 2); 
-             }
 
-           public void mostrarFibonacci() { 
-               for (int contador = 0; contador <= 10; contador++) 
-                 System.out.printf( "Fibonacci de %d es: %dn", contador, fibonacci( contador) );
-           } 
-       }
+               public int fibonacci(int numero) { 
+                   if ((numero == 0 ) || (numero == 1) )
+                      return numero; 
+                   else 
+                      return fibonacci(numero - 1) + fibonacci(numero - 2); 
+               }
+
+                public void mostrarFibonacci() { 
+                    for (int contador = 0; contador <= 10; contador++) 
+                      System.out.printf( "Fibonacci de %d es: %dn", contador, fibonacci( contador) );
+                } 
+          }
  
-       public class PruebaFibonacci { 
-             public static void main(String args[]) {
-                  CalculoFibonacci calculoFibonacci = new CalculoFibonacci(); 
-                   calculoFibonacci.mostrarFibonacci(); 
-             }
-       } 
+
+
+          public class PruebaFibonacci { 
+                public static void main(String args[]) {
+                    CalculoFibonacci calculoFibonacci = new CalculoFibonacci(); 
+                    calculoFibonacci.mostrarFibonacci(); 
+                }
+           } 
 
  Impresión:
+
  Fibonacci de 0 es: 0 
+
  Fibonacci de 1 es: 1 
+
  Fibonacci de 2 es: 1 
+
  Fibonacci de 3 es: 2 
+
  Fibonacci de 4 es: 3 
+
  Fibonacci de 5 es: 5
+
  Fibonacci de 6 es: 8
+
  Fibonacci de 7 es: 13
- Fibonacci de 8 es: 21 Fibonacci de 9 es: 34 Fibonacci de 10 es: 55 
+
+ Fibonacci de 8 es: 21 
+
+ Fibonacci de 9 es: 34
+
+ Fibonacci de 10 es: 55 
